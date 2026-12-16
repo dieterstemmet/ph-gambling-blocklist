@@ -1,6 +1,6 @@
 # Reviewed domains
 
-442 reviewed hostnames; 404 AdGuard rules after removing covered subdomains.
+515 reviewed hostnames; 469 AdGuard rules after removing covered subdomains.
 
 Generated from `data/domains.json`. Review dates describe evidence review, not live availability or licence status.
 
@@ -38,6 +38,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `bets5.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
 | `betwin.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=3) | 2026-11-17 |
 | `bigbunny.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
+| `bigwin29.com` | [Source](https://help.gcash.com/hc/en-us/articles/49798388383641-Suspension-of-Gaming-access-in-GLife) | 2026-12-16 |
 | `binggoplus.net` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `binggoplusandroid3.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `bingoplus.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
@@ -80,6 +81,11 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `bysport.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=4) | 2026-11-17 |
 | `bysports.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=4) | 2026-11-17 |
 | `bysports.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=4) | 2026-11-17 |
+| `casinomaxx.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `casinomaxx.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `casinoplus.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `casinoplus.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `casinoplus.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
 | `chamba77.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=7) | 2026-11-17 |
 | `championzone.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=13) | 2026-11-17 |
 | `colorgameplus.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
@@ -121,6 +127,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `deskwin.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
 | `deskwin.pro` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
 | `deskwin.vip` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
+| `dheightscasino.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
 | `digiwin.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=3) | 2026-11-17 |
 | `ebingo.ninogaming.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=4) | 2026-11-17 |
 | `ecasino.ninogaming.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=4) | 2026-11-17 |
@@ -146,6 +153,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `fun.bingoplus.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `funalomax.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `g777.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=13) | 2026-11-17 |
+| `gameph.com` | [Source](https://help.gcash.com/hc/en-us/articles/49798388383641-Suspension-of-Gaming-access-in-GLife) | 2026-12-16 |
 | `gamezone.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=13) | 2026-11-17 |
 | `gamezone.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=13) | 2026-11-17 |
 | `gbet.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=13) | 2026-11-17 |
@@ -193,6 +201,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `inplay.powerplay.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=7) | 2026-11-17 |
 | `jpsaya.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
 | `juan365.app` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=12) | 2026-11-17 |
+| `juan365.com` | [Source](https://itunes.apple.com/lookup?id=6749568347&country=ph) | 2026-12-16 |
 | `juan365.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=12) | 2026-11-17 |
 | `juan365.online` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=12) | 2026-11-17 |
 | `juan365.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=12) | 2026-11-17 |
@@ -219,6 +228,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `juanzone.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=12) | 2026-11-17 |
 | `juanzone.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=12) | 2026-11-17 |
 | `karera.live` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
+| `king.ph` | [Source](https://help.gcash.com/hc/en-us/articles/49798388383641-Suspension-of-Gaming-access-in-GLife) | 2026-12-16 |
 | `kkbet.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=8) | 2026-11-17 |
 | `laki.playdailyfantasy.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=10) | 2026-11-17 |
 | `lakiwin.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=10) | 2026-11-17 |
@@ -227,6 +237,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `login.747.live` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `login.747ph.live` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `lovefun.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
+| `lp.747.live` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-12-16 |
 | `lucky.bingoplus.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `luckybetsg8.casino` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
 | `luckybunny.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
@@ -241,6 +252,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `luckytok.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `luckyv.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `luckywin.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=3) | 2026-11-17 |
+| `m.casinoplus.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
 | `megaaraw.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=15) | 2026-11-17 |
 | `megaaraw.net` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=15) | 2026-11-17 |
 | `megaaraw.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=15) | 2026-11-17 |
@@ -266,8 +278,32 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `mfe.bigbunny.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `mgame.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=3) | 2026-11-17 |
 | `mgamecasino.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=3) | 2026-11-17 |
+| `midori-casino.club` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
+| `midori-casino.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
+| `midori-casino.net` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
+| `midori.bet` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
+| `midori.net` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
+| `midori.online` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
+| `midoricasino.cc` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
+| `midoricasino.club` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
+| `midoricasino.co` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
+| `midoricasino.net` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
+| `midoricasino.vip` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs-updated.pdf#page=1) | 2026-12-16 |
 | `minesplus.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
+| `newportbingoworld.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportbingoworld.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
 | `newportepicworld.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
+| `newportepicworld.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportfortuneworld.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportfortuneworld.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportgames.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportgames.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportgrandworld.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportgrandworld.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportjackpotworld.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportjackpotworld.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportluckystars.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `newportluckystars.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
 | `newportluckyworld.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
 | `newportluckyworld.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
 | `newportmegabet.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
@@ -277,6 +313,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `newportplay.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
 | `newportvmx.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
 | `newportvmx.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
+| `numeroplus.game` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=13) | 2026-12-16 |
 | `numerouno.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
 | `numerouno.egamescasino.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
 | `numerouno.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
@@ -298,6 +335,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `onlyfun.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `patokbet.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=3) | 2026-11-17 |
 | `peryaplay.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
+| `peryaplus.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
 | `peryaplus.net` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `pesomaxfun.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `ph.747.live` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
@@ -317,11 +355,13 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `play.bingoplus.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `playpal77.fun` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=7) | 2026-11-17 |
 | `playpal77.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=7) | 2026-11-17 |
+| `playtime.ph` | [Source](https://help.gcash.com/hc/en-us/articles/49798388383641-Suspension-of-Gaming-access-in-GLife) | 2026-12-16 |
 | `ppl.747ph.live` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `prizewin.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=3) | 2026-11-17 |
 | `ptgame.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=10) | 2026-11-17 |
 | `ptgaming.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=10) | 2026-11-17 |
 | `ptgaming.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=10) | 2026-11-17 |
+| `raffle.747.live` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-12-16 |
 | `raffle.747ph.live` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `rgp.egamescasino.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
 | `rlivegame.net.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=6) | 2026-11-17 |
@@ -335,6 +375,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `sg8.casino` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
 | `sg8.zone` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
 | `slotplus.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
+| `solaireonline.com` | [Source](https://help.gcash.com/hc/en-us/articles/49798388383641-Suspension-of-Gaming-access-in-GLife) | 2026-12-16 |
 | `spinplusph.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `sports.msw.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
 | `sports.ninogaming.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=4) | 2026-11-17 |
@@ -348,6 +389,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `vplus-ai.xyz` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `vplus-mx.net` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `wilyonaryo.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
+| `winfordonline.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
 | `wing.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
 | `wins.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
 | `winz.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
@@ -376,9 +418,28 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `www.789.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `www.789bingo.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=1) | 2026-11-17 |
 | `www.buenas.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=6) | 2026-11-17 |
+| `www.casinofortunegate.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.casinoplus.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.casinoplus.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.casinoplus.event.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.casinoplusdeals.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.casinoplusdeals.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.casinoplusevent.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.casinoplusfreebie.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.casinoplusfreebie.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.casinoplusoffer.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.casinoplusoffer.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.casinoplusonline.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.casinoplusonlineph.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.casinopluspromo.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.casinopluspromo.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.casinoplusrewards.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.casinoplusrewards.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.colorgame.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
 | `www.coolgameslakiwin.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=10) | 2026-11-17 |
 | `www.egamescasino.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
 | `www.fastwin.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=7) | 2026-11-17 |
+| `www.fgc88.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
 | `www.filbet.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
 | `www.filbet.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
 | `www.filgame.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
@@ -390,6 +451,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `www.filslots.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
 | `www.filslots.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
 | `www.filslots.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
+| `www.fortunegatecasino.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
 | `www.fortunelink.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=8) | 2026-11-17 |
 | `www.funalomax.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=2) | 2026-11-17 |
 | `www.gamexsports.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=8) | 2026-11-17 |
@@ -409,11 +471,18 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `www.lakilucky.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=10) | 2026-11-17 |
 | `www.lakiplay.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=10) | 2026-11-17 |
 | `www.lakiwin.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=10) | 2026-11-17 |
+| `www.laviergp.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
 | `www.laviergp.net` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
 | `www.legendlink.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=8) | 2026-11-17 |
+| `www.luckyplus.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.luckyplusbonus.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.luckyplusbonus.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.luckyplusrewards.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.luckyplusrewards.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
 | `www.luckytayasports.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=8) | 2026-11-17 |
 | `www.megajackpotdreams.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=15) | 2026-11-17 |
 | `www.megaraffle.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=15) | 2026-11-17 |
+| `www.midori-online.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
 | `www.msw.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
 | `www.newportepicworld.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
 | `www.newportgames.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
@@ -444,7 +513,11 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `www.s5.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
 | `www.s5games.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
 | `www.s5vip.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=5) | 2026-11-17 |
+| `www.solaireonline.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=1) | 2026-12-16 |
+| `www.spinmaster.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
 | `www.sportsplus.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=7) | 2026-11-17 |
+| `www.superace.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
+| `www.tablegame.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Registered-Brands-and-Domain-Names-URLs-of-Licensed-Casinos.pdf#page=2) | 2026-12-16 |
 | `www.tregs.sg8.casino` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
 | `wzr.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=11) | 2026-11-17 |
 | `xoplay.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |

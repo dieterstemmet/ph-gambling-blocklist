@@ -31,3 +31,9 @@
 - Added a regression proving visible URL paths, referral queries and fragments cannot become candidate hostnames. The live watch now reports 13 candidates, ten already covered, one shared-host exclusion and zero source errors. All 30 offline tests pass; generated output is reproducible.
 - One built-in Codex diff review found the same privacy boundary needed to cover scheme-less URLs. Reproduced it and extended sanitization to bare-host URLs and case-insensitive schemes. Mutation testing identified additional entity, line-break, void-tag and credential-only cases; added those regressions and removed the unused initial depth assignment.
 - Final verification: 31 tests passed; no duplicate candidates at 0.8; worst whole-project CRAP 9.0; all 50 selected changed-file mutations killed with no uncovered sites. The cached real-page extraction retained the same 14 hostnames. This follow-up used one model review invocation and no paid acquisition APIs.
+
+## 2026-12-16
+
+- Compared the deployed 404-rule file with main and reviewed both November 30 PAGCOR registers. Added 56 hostnames from those registers, 11 Midori aliases from November 12, five former GLife merchant domains and the JUAN365 developer domain from Apple.
+- Matched Apple's public app association files with App Store bundle IDs for Casino Plus PH, BingoPlus and ArenaPlus. Verified seller domains for those apps plus GameZone, JUAN365, OKBet and OKGames. These checks establish domain coverage. Gameplay in a running app remains untested.
+- Rebuilt 515 records into 469 rules. All 31 offline tests passed. An isolated AdGuard Home v0.107.80 blocked all 2,060 IPv4 and IPv6 queries for those hosts and test subdomains. Three controls resolved normally.

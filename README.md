@@ -2,7 +2,13 @@
 
 Block Philippine gambling platforms with AdGuard Home or Private AdGuard DNS. Every hostname has a public evidence link and a review date.
 
-The list combines PAGCOR's domain register with reviewed destinations found in public gambling promotions. See the [domain tracker](docs/domains.md) for current counts, evidence and review dates. Licensed and unlicensed gambling platforms are in scope; coverage is not the entire Philippine gambling market.
+Sources include both PAGCOR registers, App Store developer listings, former GLife gaming merchants and public gambling promotions. See the [domain tracker](docs/domains.md) for current counts, evidence and review dates. Licensed and unlicensed gambling platforms are in scope; coverage is not the entire Philippine gambling market.
+
+## Mobile apps
+
+An app using AdGuard for DNS gets the same block as a browser. For example, the Casino Plus PH iPhone app is associated with `casinoplus.com.ph`. The rule also covers `m.casinoplus.com.ph` and other subdomains. A domain association alone cannot establish which servers handle login or gameplay.
+
+The list allows App Store downloads. Apps can still reach unlisted servers, use existing connections or use another DNS resolver. To check an app you manage, turn off cellular data, close and reopen the app on filtered Wi-Fi, and check the AdGuard query log for blocked and allowed requests. Report only dedicated gambling hostnames with public evidence.
 
 ## Subscribe
 
