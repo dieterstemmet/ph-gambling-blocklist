@@ -3,8 +3,8 @@
 ! Homepage: https://github.com/dieterstemmet/ph-gambling-blocklist
 ! License: MIT
 ! Expires: 1 days
-! Last reviewed: 2026-11-17
-! Rules: 404
+! Last reviewed: 2026-12-16
+! Rules: 469
 ||123bingo.ph^
 ||123go.com^
 ||123go.games^
@@ -36,6 +36,7 @@
 ||bets5.ph^
 ||betwin.ph^
 ||bigbunny.ph^
+||bigwin29.com^
 ||binggoplus.net^
 ||binggoplusandroid3.com^
 ||bingoplus.com^
@@ -78,6 +79,11 @@
 ||bysport.ph^
 ||bysports.com^
 ||bysports.ph^
+||casinomaxx.com.ph^
+||casinomaxx.ph^
+||casinoplus.com^
+||casinoplus.com.ph^
+||casinoplus.ph^
 ||chamba77.com^
 ||championzone.ph^
 ||colorgameplus.com^
@@ -118,6 +124,7 @@
 ||deskwin.ph^
 ||deskwin.pro^
 ||deskwin.vip^
+||dheightscasino.com^
 ||digiwin.ph^
 ||ebingo.ninogaming.com^
 ||ecasino.ninogaming.com^
@@ -141,6 +148,7 @@
 ||fishplus.ph^
 ||funalomax.com^
 ||g777.ph^
+||gameph.com^
 ||gamezone.com.ph^
 ||gamezone.ph^
 ||gbet.com^
@@ -187,6 +195,7 @@
 ||inplay.powerplay.ph^
 ||jpsaya.ph^
 ||juan365.app^
+||juan365.com^
 ||juan365.com.ph^
 ||juan365.online^
 ||juan365.ph^
@@ -213,6 +222,7 @@
 ||juanzone.com.ph^
 ||juanzone.ph^
 ||karera.live^
+||king.ph^
 ||kkbet.ph^
 ||laki.playdailyfantasy.com^
 ||lakiwin.com^
@@ -254,8 +264,32 @@
 ||megavph.com^
 ||mgame.ph^
 ||mgamecasino.ph^
+||midori-casino.club^
+||midori-casino.com^
+||midori-casino.net^
+||midori.bet^
+||midori.net^
+||midori.online^
+||midoricasino.cc^
+||midoricasino.club^
+||midoricasino.co^
+||midoricasino.net^
+||midoricasino.vip^
 ||minesplus.ph^
+||newportbingoworld.com^
+||newportbingoworld.ph^
 ||newportepicworld.com^
+||newportepicworld.ph^
+||newportfortuneworld.com^
+||newportfortuneworld.ph^
+||newportgames.com^
+||newportgames.ph^
+||newportgrandworld.com^
+||newportgrandworld.ph^
+||newportjackpotworld.com^
+||newportjackpotworld.ph^
+||newportluckystars.com^
+||newportluckystars.ph^
 ||newportluckyworld.com^
 ||newportluckyworld.ph^
 ||newportmegabet.com^
@@ -265,6 +299,7 @@
 ||newportplay.com^
 ||newportvmx.com^
 ||newportvmx.ph^
+||numeroplus.game^
 ||numerouno.com.ph^
 ||numerouno.egamescasino.ph^
 ||numerouno.ph^
@@ -285,6 +320,7 @@
 ||onlyfun.ph^
 ||patokbet.com^
 ||peryaplay.ph^
+||peryaplus.com^
 ||peryaplus.net^
 ||pesomaxfun.com^
 ||phplay.bond^
@@ -301,6 +337,7 @@
 ||pinoygamessg8.club^
 ||playpal77.fun^
 ||playpal77.ph^
+||playtime.ph^
 ||prizewin.ph^
 ||ptgame.ph^
 ||ptgaming.com.ph^
@@ -317,6 +354,7 @@
 ||sg8.casino^
 ||sg8.zone^
 ||slotplus.ph^
+||solaireonline.com^
 ||spinplusph.com^
 ||sports.msw.ph^
 ||sports.ninogaming.com^
@@ -329,6 +367,7 @@
 ||vplus-ai.xyz^
 ||vplus-mx.net^
 ||wilyonaryo.com^
+||winfordonline.com^
 ||wing.ph^
 ||wins.ph^
 ||winz.ph^
@@ -354,8 +393,25 @@
 ||www.789.com^
 ||www.789bingo.com^
 ||www.buenas.ph^
+||www.casinofortunegate.com^
+||www.casinoplus.event.com.ph^
+||www.casinoplusdeals.com^
+||www.casinoplusdeals.com.ph^
+||www.casinoplusevent.com^
+||www.casinoplusfreebie.com^
+||www.casinoplusfreebie.com.ph^
+||www.casinoplusoffer.com^
+||www.casinoplusoffer.com.ph^
+||www.casinoplusonline.com^
+||www.casinoplusonlineph.com^
+||www.casinopluspromo.com^
+||www.casinopluspromo.com.ph^
+||www.casinoplusrewards.com^
+||www.casinoplusrewards.com.ph^
+||www.colorgame.com.ph^
 ||www.egamescasino.ph^
 ||www.fastwin.ph^
+||www.fgc88.com^
 ||www.filbet.com.ph^
 ||www.filgame.com.ph^
 ||www.filgame.ph^
@@ -363,6 +419,7 @@
 ||www.filplay.ph^
 ||www.filslots.com.ph^
 ||www.filslots.ph^
+||www.fortunegatecasino.com^
 ||www.fortunelink.com.ph^
 ||www.gamexsports.com.ph^
 ||www.gamezone88.com^
@@ -372,20 +429,25 @@
 ||www.igoegaming.ph^
 ||www.inplay.ph^
 ||www.jackpotcombo.com^
-||www.juan365.com^
 ||www.laki.casino^
 ||www.laki7.com^
 ||www.lakigames.com^
 ||www.lakijackpot.com^
 ||www.lakilucky.com^
 ||www.lakiplay.com^
+||www.laviergp.com^
 ||www.laviergp.net^
 ||www.legendlink.com^
+||www.luckyplus.com^
+||www.luckyplusbonus.com^
+||www.luckyplusbonus.com.ph^
+||www.luckyplusrewards.com^
+||www.luckyplusrewards.com.ph^
 ||www.luckytayasports.com^
 ||www.megajackpotdreams.com^
 ||www.megaraffle.ph^
+||www.midori-online.com^
 ||www.msw.ph^
-||www.newportgames.com^
 ||www.ninogaming.com^
 ||www.ok-games.ph^
 ||www.ok-web.okbet.com^
@@ -407,5 +469,8 @@
 ||www.playsg8.com^
 ||www.s5games.ph^
 ||www.s5vip.ph^
+||www.spinmaster.com.ph^
+||www.superace.com.ph^
+||www.tablegame.com.ph^
 ||wzr.ph^
 ||xoplay.ph^
