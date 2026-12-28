@@ -1,6 +1,6 @@
 # Reviewed domains
 
-534 reviewed hostnames; 488 AdGuard rules after removing covered subdomains.
+535 reviewed hostnames; 485 AdGuard rules after removing covered subdomains.
 
 Generated from `data/domains.json`. Review dates describe evidence review, not live availability or licence status.
 
@@ -321,6 +321,7 @@ Generated from `data/domains.json`. Review dates describe evidence review, not l
 | `newportplay.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
 | `newportvmx.com` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
 | `newportvmx.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=14) | 2026-11-17 |
+| `ninogaming.com` | [Source](https://ninogaming.com/game) | 2026-12-28 |
 | `numeroplus.game` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=13) | 2026-12-16 |
 | `numerouno.com.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |
 | `numerouno.egamescasino.ph` | [Source](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf#page=9) | 2026-11-17 |

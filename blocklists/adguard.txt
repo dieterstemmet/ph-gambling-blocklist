@@ -4,7 +4,7 @@
 ! License: MIT
 ! Expires: 1 days
 ! Last reviewed: 2026-12-28
-! Rules: 488
+! Rules: 485
 ||123bingo.ph^
 ||123go.com^
 ||123go.games^
@@ -134,8 +134,6 @@
 ||deskwin.vip^
 ||dheightscasino.com^
 ||digiwin.ph^
-||ebingo.ninogaming.com^
-||ecasino.ninogaming.com^
 ||eplay.egamescasino.ph^
 ||esportsbet.ph^
 ||esportsbetegamescasino.ph^
@@ -307,6 +305,7 @@
 ||newportplay.com^
 ||newportvmx.com^
 ||newportvmx.ph^
+||ninogaming.com^
 ||numeroplus.game^
 ||numerouno.com.ph^
 ||numerouno.egamescasino.ph^
@@ -374,7 +373,6 @@
 ||solaireonline.com^
 ||spinplusph.com^
 ||sports.msw.ph^
-||sports.ninogaming.com^
 ||sportsplus.com.ph^
 ||sportsplus.ph^
 ||texasplus.ph^
@@ -465,7 +463,6 @@
 ||www.megaraffle.ph^
 ||www.midori-online.com^
 ||www.msw.ph^
-||www.ninogaming.com^
 ||www.ok-games.ph^
 ||www.ok-web.okbet.com^
 ||www.okapp.chat^
