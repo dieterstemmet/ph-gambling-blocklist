@@ -3,8 +3,8 @@
 ! Homepage: https://github.com/dieterstemmet/ph-gambling-blocklist
 ! License: MIT
 ! Expires: 1 days
-! Last reviewed: 2026-12-16
-! Rules: 469
+! Last reviewed: 2026-12-28
+! Rules: 488
 ||123bingo.ph^
 ||123go.com^
 ||123go.games^
@@ -24,6 +24,7 @@
 ||789games.com^
 ||789play.com^
 ||allinbet.ph^
+||arenaplus.app^
 ||arenaplus.com.ph^
 ||arenaplus.net^
 ||arenaplus.ph^
@@ -65,6 +66,13 @@
 ||buenas.win^
 ||buenasfun.ph^
 ||buenasgames.ph^
+||buenasplay.app^
+||buenasplay.club^
+||buenasplay.com^
+||buenasplay.com.ph^
+||buenasplay.game^
+||buenasplay.live^
+||buenasplay.online^
 ||buenasplay.ph^
 ||by-bet.com^
 ||bybet.app^
@@ -318,7 +326,13 @@
 ||okgames.ph^
 ||okplay.ph^
 ||onlyfun.ph^
+||panaloplay777.com^
 ||patokbet.com^
+||patokgame.com^
+||patokgame.com.ph^
+||patokgame.ph^
+||patokgames.com.ph^
+||patokgames.ph^
 ||peryaplay.ph^
 ||peryaplus.com^
 ||peryaplus.net^
@@ -344,6 +358,9 @@
 ||ptgaming.ph^
 ||rgp.egamescasino.ph^
 ||rlivegame.net.ph^
+||royal-live.ph^
+||royalcasino.com.ph^
+||royalplay.ph^
 ||s5-games.ph^
 ||s5.com^
 ||s5casino.ph^
@@ -466,6 +483,8 @@
 ||www.okgames.net^
 ||www.okpisoluck.com^
 ||www.okpisoluck.ph^
+||www.panaloplay.ph^
+||www.phplay.me^
 ||www.playsg8.com^
 ||www.s5games.ph^
 ||www.s5vip.ph^
