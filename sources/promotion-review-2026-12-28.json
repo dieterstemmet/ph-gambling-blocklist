@@ -1,0 +1,27 @@
+{
+  "reviewed_on": "2026-12-28",
+  "checked_at": "2026-12-28T01:00:56.451469+00:00",
+  "source_snapshots": [
+    {
+      "id": "phwin-public-channel",
+      "url": "https://t.me/s/phwintgchannel",
+      "sha256": "4a61aafdd3b2630107809375ae7c34947ae9ccbff477188530ff1968ba64631e"
+    },
+    {
+      "id": "phplay-public-channel",
+      "url": "https://t.me/s/PHPLAY_Offical",
+      "sha256": "c2d4a22b7ad532eafb7b3e992b71e3dc50dd255233994dbaa403bb4a52d493a9"
+    }
+  ],
+  "accepted_hosts": [
+    "www.phplay.me"
+  ],
+  "pending_hosts": [
+    "chatlink.wchatlink.com",
+    "file.zs111.xyz"
+  ],
+  "excluded_hosts": [
+    "t.me"
+  ],
+  "review_basis": "The July 24, 2025 login link and two PHPLAY links in https://t.me/PHPLAY_Offical/385 point to www.phplay.me. The post promotes a bonus. This establishes historical use only."
+}

@@ -1,0 +1,11 @@
+{
+  "url": "https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-PAGCOR-Accredited-Gaming-System-Administrators-and-Registered-Brands-and-Domain-Names-URLs.pdf",
+  "published_on": "2026-12-15",
+  "sha256": "ac8d27c1ad83cc769e4500de40c74edfd25c81690931f2ac0ee1b042b531e745",
+  "pages": 14,
+  "extracted_hosts": 444,
+  "extraction_issues": [],
+  "retrieved_at": "2026-12-28T01:03:54.417667+00:00",
+  "extractor": "pypdf 7.1.0",
+  "review_note": "Checked all 18 additions in the domain columns on pages 3, 5, 6 and 13 with pdftotext. Retained nine historical entries absent from this edition."
+}
